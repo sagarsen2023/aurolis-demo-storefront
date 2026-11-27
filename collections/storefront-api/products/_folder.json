@@ -1,0 +1,9 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "description": "",
+  "id": "312c567f-acaa-4269-b2b1-9a40f3dc34ad",
+  "name": "Products",
+  "seq": 1000
+}

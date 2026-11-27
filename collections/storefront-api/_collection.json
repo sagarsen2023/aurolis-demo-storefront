@@ -1,0 +1,17 @@
+{
+  "auth": {
+    "token": "{{token}}",
+    "type": "bearer"
+  },
+  "description": "",
+  "id": "52e7045d-bd55-4821-b020-ef7ad31402f7",
+  "name": "Storefront API",
+  "seq": 1000,
+  "variables": [
+    {
+      "enabled": true,
+      "key": "productId",
+      "value": "1"
+    }
+  ]
+}

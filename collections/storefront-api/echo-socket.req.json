@@ -1,0 +1,22 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "description": "",
+  "headers": [],
+  "id": "06c6e827-a096-4024-b904-c0ff567d14c4",
+  "messages": [
+    {
+      "body": "{\"type\": \"ping\", \"from\": \"aurolis\"}",
+      "event": "",
+      "format": "json",
+      "id": "4f151e8f-9dd0-4eb5-8897-8ad08c673ed3",
+      "name": "{\"type\": \"ping\", \"from\": \"aurolis\"}"
+    }
+  ],
+  "name": "Echo socket",
+  "params": [],
+  "protocol": "websocket",
+  "seq": 3000,
+  "url": "wss://echo.websocket.org"
+}

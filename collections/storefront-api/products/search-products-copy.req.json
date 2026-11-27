@@ -1,0 +1,39 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "body": {
+    "mode": "none"
+  },
+  "description": "",
+  "headers": [
+    {
+      "enabled": true,
+      "key": "Accept",
+      "value": "application/json"
+    },
+    {
+      "enabled": true,
+      "key": "X-Client",
+      "value": "aurolis-demo"
+    }
+  ],
+  "id": "7e77c11b-105d-4b00-bf9f-408929078071",
+  "method": "GET",
+  "name": "Search products copy",
+  "params": [
+    {
+      "enabled": true,
+      "key": "q",
+      "value": "phone"
+    },
+    {
+      "enabled": true,
+      "key": "limit",
+      "value": "3"
+    }
+  ],
+  "protocol": "http",
+  "seq": 3500,
+  "url": "https://dummyjson.com/products/search"
+}
